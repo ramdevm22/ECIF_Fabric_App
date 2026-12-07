@@ -1,8 +1,6 @@
 # ECIF Supplier Scope & Milestones - Microsoft Fabric App
 
-A form-based web app, built on the **Rayfin Universal App Template** as a **Microsoft Fabric App (Rayfin)**, that replaces the ECIF supplier scope and milestone Excel template. Requestors fill in and submit ECIF requests; reviewers approve, reject or ask for changes; the data is ready for **Power BI** reporting.
-
-> Status: working prototype. See [Known limitations](#known-limitations) before using it for real data.
+A form-based web app, built on the **Rayfin Universal App Template** as a **Microsoft Fabric App (Rayfin)**, that replaces the ECIF supplier scope and milestone Excel template. Requestors fill in and submit ECIF requests; reviewers approve, reject or ask for changes; the data is ready for **Power BI** reporting. 
 
 ---
 
